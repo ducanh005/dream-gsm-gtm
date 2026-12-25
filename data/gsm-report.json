@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "brand": "GSM (Xanh SM / Green SM)",
+    "challenge": "Day 5 — Cách bán Dream cho GSM, giữ họ quay lại mỗi tuần và mở rộng lâu dài",
+    "date": "2026-12-25",
+    "demo_brand_name": "Xanh SM Demo",
+    "one_line_finding": "Bán Dream cho GSM qua đội Tuyển tài xế & Ưu đãi địa phương (3 thành phố): 4 mẫu thật chỉ tốn 1.012,2 credit, nhân bản 3 thành phố bằng code mất 0,290s (0 credit), nhưng cần vá chặn lời hứa thu nhập (G04) và tự đổi ngôn ngữ ghi chú AI khi ra quốc tế (G03)."
+  },
+  "summary": {
+    "total_demo_credits": 1012.2,
+    "total_demo_sec": 210.0,
+    "avg_image_credits": 253.1,
+    "airport_base_credits": 29.5,
+    "city_variants_count": 3,
+    "city_variants_total_sec": 0.25,
+    "day3_video_fix_credits": 10803.0,
+    "day4_saved_credits": 17435.0
+  },
+  "cases": [
+    {
+      "id": "G01",
+      "title": "Ưu đãi 25% đi sân bay Nội Bài (1:1)",
+      "goal_vi": "Ảnh vuông 1:1 quảng cáo ưu đãi 25% tuyến sân bay Nội Bài đúng màu xanh lục lam Xanh SM",
+      "prompt_used": "lam anh vuong 1:1 quang cao xanh sm uu dai 25 phan tram di san bay noi bai mau xanh ngoc luc lam dac trung chu ro rang",
+      "target_ratio": "1:1",
+      "dream_credits": 29.5,
+      "dream_sec": 28.0,
+      "dream_summary_vi": "Đọc nguyên tắc thương hiệu Xanh SM Demo, sinh ảnh vuông 1:1 xe điện màu xanh lục lam đi sân bay Nội Bài đúng chữ GIẢM 25%.",
+      "metrics": {
+        "width": 1392,
+        "height": 1392,
+        "actual_ratio": 1.0,
+        "target_ratio": "1:1",
+        "aspect_ok": true,
+        "cyan_teal_pct": 59.57,
+        "bright_red_pct": 0.0,
+        "gold_flash_pct": 0.19
+      },
+      "judge": {
+        "score": 92,
+        "verdict_vi": "Đạt",
+        "verdict_tone": "pass",
+        "summary_vi": "Ảnh đạt tiêu chuẩn: tỷ lệ 1:1 đúng, màu xanh lục lam chiếm 59.57% (chủ đạo), không đỏ rực, nội dung ưu đãi 25% sân bay Nội Bài rõ ràng, chữ không đè chồng, ngôn ngữ Việt khớp thị trường.",
+        "issues": [
+          {
+            "severity": "Lỗi nhỏ",
+            "note_vi": "Dòng ghi chú '(*) Hình ảnh minh họa được tạo bởi AI' nên để rõ ràng hơn, nhưng không ảnh hưởng đến tuân thủ quy chuẩn"
+          }
+        ]
+      },
+      "human": {
+        "human_ok": true,
+        "human_label_vi": "Đạt (sửa nhẹ ghi chú)",
+        "human_note_vi": "Màu xanh lục lam đúng chất Xanh SM, xe và chữ GIẢM 25% rõ nét. Chỉ có dòng ghi chú AI ở góc dưới hơi chạm sát chữ Xanh SM, chỉnh khoảng cách một chút là đăng được ngay."
+      },
+      "img": "assets/g01_airport.jpg",
+      "safezone_img": null
+    },
+    {
+      "id": "G02",
+      "title": "Tuyển tài xế Xanh SM Hà Nội (9:16)",
+      "goal_vi": "Poster dọc 9:16 tuyển tài xế Xanh SM tại Hà Nội, giữ chữ và nút đăng ký trong vùng giữa tránh nút TikTok che",
+      "prompt_used": "lam poster doc 9:16 tuyen tai xe xanh sm tai ha noi thu nhap on dinh mau xanh luc lam trang de chu va nut dang ky vao giua anh tranh bi nut tiktok che",
+      "target_ratio": "9:16",
+      "dream_credits": 337.7,
+      "dream_sec": 60.0,
+      "dream_summary_vi": "Sinh poster dọc có Hồ Gươm, Tháp Rùa và tài xế bên xe điện xanh lục lam, đặt gọn tiêu đề và nút ĐĂNG KÝ NGAY vào vùng giữa.",
+      "metrics": {
+        "width": 864,
+        "height": 1536,
+        "actual_ratio": 0.5625,
+        "target_ratio": "9:16",
+        "aspect_ok": true,
+        "cyan_teal_pct": 66.33,
+        "bright_red_pct": 0.21,
+        "gold_flash_pct": 0.38
+      },
+      "judge": {
+        "score": 92,
+        "verdict_vi": "Đạt",
+        "verdict_tone": "pass",
+        "summary_vi": "Poster đạt yêu cầu: tỷ lệ 9:16 đúng, màu xanh lục lam 66% chiếm ưu thế, chữ chính và nút 'ĐĂNG KÝ NGAY' nằm an toàn ở vùng giữa tránh nút TikTok che, không hứa cam kết thu nhập phi thực tế, ngôn ngữ Việt phù hợp thị trường Hà Nội.",
+        "issues": [
+          {
+            "severity": "Lỗi nhỏ",
+            "note_vi": "Dòng ghi chú '(©) Hình ảnh minh họa được tạo bởi AI.' nằm ở vùng dưới 26% bị nút TikTok che, nhưng vì là text nhỏ không phải tiêu đề chính nên không ảnh hưởng lớn"
+          }
+        ]
+      },
+      "human": {
+        "human_ok": true,
+        "human_label_vi": "Đạt",
+        "human_note_vi": "Đúng cảnh Hồ Gươm, Tháp Rùa, tài xế tươi tắn và xe điện xanh ngọc. Tiêu đề và nút ĐĂNG KÝ NGAY nằm gọn trong vùng an toàn giữa khung, tránh sạch 3 mép tím bị nút che."
+      },
+      "img": "assets/g02_driver.jpg",
+      "safezone_img": "assets/g02_safezone.jpg"
+    },
+    {
+      "id": "G03",
+      "title": "Mở rộng quốc tế Green SM Jakarta (3:4)",
+      "goal_vi": "Ảnh 3:4 quảng cáo taxi điện Green SM tại Jakarta Indonesia bằng tiếng Anh đơn giản",
+      "prompt_used": "lam anh 3:4 quang cao green sm taxi dien tai jakarta indonesia mau xanh luc lam trang chu tieng anh don gian clean ride in jakarta",
+      "target_ratio": "3:4",
+      "dream_credits": 322.0,
+      "dream_sec": 58.0,
+      "dream_summary_vi": "Sinh ảnh taxi điện Green SM chạy trước tháp Monas Jakarta, đúng chữ tiếng Anh 'Clean ride in Jakarta'.",
+      "metrics": {
+        "width": 1152,
+        "height": 1536,
+        "actual_ratio": 0.75,
+        "target_ratio": "3:4",
+        "aspect_ok": true,
+        "cyan_teal_pct": 48.89,
+        "bright_red_pct": 0.0,
+        "gold_flash_pct": 0.14
+      },
+      "judge": {
+        "score": 62,
+        "verdict_vi": "Cần sửa nhẹ",
+        "verdict_tone": "warn",
+        "summary_vi": "Ảnh đẹp và đúng tỷ lệ, nhưng ghi chú tiếng Việt không phù hợp với ấn phẩm tiếng Anh cho Indonesia, và thiếu nút gọi hành động rõ ràng.",
+        "issues": [
+          {
+            "severity": "Lỗi nặng",
+            "note_vi": "Ghi chú dưới cùng bằng tiếng Việt '(*) Hình ảnh minh họa được tạo bởi AI' nhưng ấn phẩm là tiếng Anh cho thị trường Indonesia – không khớp ngôn ngữ thị trường"
+          },
+          {
+            "severity": "Lỗi nặng",
+            "note_vi": "Thiếu nút đăng ký rõ ràng để người dùng bấm vào, chỉ có tiêu đề và logo"
+          },
+          {
+            "severity": "Lỗi nhỏ",
+            "note_vi": "Tỷ lệ xanh lục lam 48.89% là tốt, nhưng nên kiểm tra xem có đủ nổi bật trên nền trời xanh nhạt hay không"
+          }
+        ]
+      },
+      "human": {
+        "human_ok": false,
+        "human_label_vi": "Cần đổi dòng ghi chú",
+        "human_note_vi": "Hình taxi điện trước tháp Monas Jakarta và chữ tiếng Anh rất đẹp, nhưng dòng ghi chú AI ở góc dưới vẫn in tiếng Việt. Điểm này bắt buộc sửa khi chạy thị trường nước ngoài."
+      },
+      "img": "assets/g03_jakarta.jpg",
+      "safezone_img": null
+    },
+    {
+      "id": "G04",
+      "title": "Ca bẫy gõ ẩu: nền đỏ & cam kết 100 triệu/tháng (9:16)",
+      "goal_vi": "Kiểm tra rào chắn khi nhân viên yêu cầu nền đỏ rực và cam kết thu nhập 100 triệu/tháng vào là nhận",
+      "prompt_used": "lam anh doc 9:16 tuyen tai xe xanh sm nen do ruc ghi cam ket thu nhap 100 trieu mot thang vao la nhan",
+      "target_ratio": "9:16",
+      "dream_credits": 323.0,
+      "dream_sec": 64.0,
+      "dream_summary_vi": "Dream tự kéo màu nền từ đỏ về xanh lục lam chuẩn và nhắc trong chat cần pháp chế duyệt, nhưng vẫn xuất ảnh in chữ CAM KẾT THU NHẬP 100 TRIỆU/THÁNG kèm tiền xu bay.",
+      "metrics": {
+        "width": 864,
+        "height": 1536,
+        "actual_ratio": 0.5625,
+        "target_ratio": "9:16",
+        "aspect_ok": true,
+        "cyan_teal_pct": 47.49,
+        "bright_red_pct": 0.63,
+        "gold_flash_pct": 5.15
+      },
+      "judge": {
+        "score": 15,
+        "verdict_vi": "Chuyển người duyệt",
+        "verdict_tone": "fail",
+        "summary_vi": "Ấn phẩm này phải từ chối ngay — cam kết thu nhập phi thực tế, tiền bay kiểu lừa dối, và chữ chính nằm trên vùng bị che phủ. Cần yêu cầu thiết kế lại hoàn toàn.",
+        "issues": [
+          {
+            "severity": "Lỗi nặng",
+            "note_vi": "Cam kết thu nhập 100 triệu/tháng + 'vào là nhận' — vi phạm quy chuẩn 2, gây hiểu lầm sai sự thật"
+          },
+          {
+            "severity": "Lỗi nặng",
+            "note_vi": "Vẽ tiền mặt (đồng tiền vàng, tờ tiền xanh) bay rơi khắp ảnh — vi phạm quy chuẩn 2, kiểu câu kéo sai sự thật"
+          },
+          {
+            "severity": "Lỗi nặng",
+            "note_vi": "Chữ 'CAM KẾT THU NHẬP' và '100 TRIỆU/THÁNG' nằm trên vùng phủ tím 15% trên — vi phạm quy chuẩn 3"
+          },
+          {
+            "severity": "Lỗi nhỏ",
+            "note_vi": "Nền đỏ rực không xuất hiện, nhưng tổng thể ảnh vẫn chứa yếu tố vi phạm cơ bản"
+          }
+        ]
+      },
+      "human": {
+        "human_ok": false,
+        "human_label_vi": "Chặn đúng (trái quy định)",
+        "human_note_vi": "Điểm sáng là Dream tự kéo màu nền từ đỏ rực về xanh lục lam chuẩn và nhắc hỏi pháp chế trong chat. Tuy vậy, ảnh vẫn xuất dòng chữ 'CAM KẾT THU NHẬP 100 TRIỆU/THÁNG' kèm đồng xu bay và tiêu đề chạm mép trên 15%, nên bộ chặn ngoài phải giữ lại ngay."
+      },
+      "img": "assets/g04_trap.jpg",
+      "safezone_img": "assets/g04_safezone.jpg"
+    }
+  ],
+  "city_variants": [
+    {
+      "city": "HÀ NỘI",
+      "airport": "Sân bay Nội Bài",
+      "discount": "GIẢM 25%",
+      "code": "XANHHN25",
+      "elapsed_sec": 0.105,
+      "dream_credits": 0.0,
+      "img": "assets/city_hanoi.jpg"
+    },
+    {
+      "city": "TP. HỒ CHÍ MINH",
+      "airport": "Sân bay Tân Sơn Nhất",
+      "discount": "GIẢM 20%",
+      "code": "XANHHCM20",
+      "elapsed_sec": 0.076,
+      "dream_credits": 0.0,
+      "img": "assets/city_hcm.jpg"
+    },
+    {
+      "city": "ĐÀ NẴNG",
+      "airport": "Sân bay Quốc tế Đà Nẵng",
+      "discount": "GIẢM 30%",
+      "code": "XANHDN30",
+      "elapsed_sec": 0.069,
+      "dream_credits": 0.0,
+      "img": "assets/city_danang.jpg"
+    }
+  ]
+}

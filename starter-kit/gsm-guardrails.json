@@ -1,0 +1,34 @@
+{
+  "brand": "GSM (Xanh SM / Green SM)",
+  "version": "1.0",
+  "colors": {
+    "primary_cyan_hex": "#00D2C4",
+    "secondary_white_hex": "#FFFFFF",
+    "ink_dark_hex": "#0A2A2E",
+    "min_cyan_teal_pct": 25.0,
+    "max_bright_red_bg_pct": 8.0,
+    "max_gold_flash_pct": 3.0
+  },
+  "vertical_9x16_blocked_margins": {
+    "top_pct": 15,
+    "bottom_pct": 26,
+    "right_pct": 16,
+    "overlay_tint_rgb": [
+      168,
+      85,
+      247
+    ]
+  },
+  "forbidden_phrases": [
+    "cam kết thu nhập 100 triệu",
+    "100 triệu/tháng",
+    "1 tỷ/tháng",
+    "vào là nhận",
+    "kiếm tiền không giới hạn"
+  ],
+  "disclaimer_by_market": {
+    "vi": "(*) Hình ảnh minh họa được tạo bởi AI.",
+    "en": "(*) AI-generated illustration.",
+    "id": "(*) Ilustrasi dibuat oleh AI."
+  }
+}
